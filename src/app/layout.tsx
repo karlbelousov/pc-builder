@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={cn(geistSans.variable, geistMono.variable, "font-sans", inter.variable)}>
+    <html lang="ru" className={cn(geistSans.variable, geistMono.variable, "font-sans", inter.variable, 'dark')}>
       <body>{children}</body>
     </html>
   );
