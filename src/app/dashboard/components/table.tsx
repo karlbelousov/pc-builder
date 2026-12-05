@@ -25,6 +25,7 @@ import {
 import { Dialog, DialogTrigger } from "@/components/ui/dialog";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
+import { AddComponentDialogContent } from "./add-component-dialog";
 
 const iconMap: Record<ComponentCategory["icon"], React.ElementType> = {
   Cpu,
@@ -102,6 +103,14 @@ export function TableParts({
                       {selected ? "Изменить" : "Добавить"}
                     </Button>
                   </DialogTrigger>
+                  <AddComponentDialogContent
+                    categoryId={category.id}
+                    categoryName={category.name}
+                    onSelect={(c) => {
+                      onSelectedComponent(category.id, c);
+                      setOpenCategoryId(null);
+                    }}
+                  />
                 </Dialog>
               </TableCell>
             </TableRow>
