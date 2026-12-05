@@ -6,7 +6,6 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Plus } from "lucide-react";
 
 type Props = {
   name: string;
@@ -32,7 +31,6 @@ export function ComponentCard({ name, price, onClick }: Props) {
           className="w-full gap-1.5"
           onClick={onClick}
         >
-          <Plus className="w-3.5 h-3.5" />
           Добавить
         </Button>
       </CardFooter>
